@@ -1,0 +1,100 @@
+/* Page Background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #6a0dad, #9b59b6);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Quiz Container */
+.quiz-container {
+  width: 450px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* Title */
+.quiz-container h1 {
+  color: #6a0dad;
+  margin-bottom: 20px;
+}
+
+/* Question */
+.question {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Options Container */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Option Buttons */
+.options button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: gray;   /* visible purple color */
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  display: block;              /* always display */
+  opacity: 1;                  /* always visible */
+  visibility: visible;         /* prevent hiding */
+  transition: background-color 0.3s ease;
+}
+
+.options button:hover {
+  background-color: #6a0dad;
+}
+
+/* Next Button */
+.next-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #6a0dad;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.next-btn:hover {
+  background: #4b0082;
+}
+
+/* Result Section */
+.result {
+  font-size: 20px;
+  font-weight: bold;
+  color: #6a0dad;
+  margin-top: 20px;
+}
+
+/* Restart Button */
+.restart-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #9b59b6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.restart-btn:hover {
+  background: #6a0dad;
+}
